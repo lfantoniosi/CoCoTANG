@@ -410,7 +410,7 @@
 		)
 		(property "Value" "74LVC245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "fd6b0f58-9bcf-48b7-8787-3970ad41257c")
 			(effects
 				(font
@@ -1060,7 +1060,7 @@
 		)
 		(property "Value" "74LVC245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "1a1ccd87-64b6-4deb-9952-8ad381842038")
 			(effects
 				(font
@@ -3396,7 +3396,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 3.556 -0.127 90)
+			(at 1.524 -0.127 90)
 			(layer "F.Fab")
 			(uuid "880c45f3-fc48-44ca-add3-aca7886c351f")
 			(effects
@@ -3651,7 +3651,7 @@
 		)
 		(property "Value" "74HC139"
 			(at 0 3.45 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "11bb70fc-e7bf-4e00-a5f2-b894130d2e87")
 			(effects
 				(font
@@ -4675,7 +4675,7 @@
 			)
 		)
 		(property "Value" "104"
-			(at -2.794 1.68 0)
+			(at -0.254 1.68 0)
 			(layer "F.Fab")
 			(uuid "91ee5001-c726-4207-a06d-2fc5fe12b367")
 			(effects
@@ -5501,7 +5501,7 @@
 			)
 		)
 		(property "Value" "MMBT3904-TP"
-			(at 0 -7.093 0)
+			(at -0.5001 2.413 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "18d98292-844a-40e3-a4ac-8f287b4426cf")
@@ -8267,7 +8267,7 @@
 			)
 		)
 		(property "Value" "MMBT3904-TP"
-			(at 1.778 0 0)
+			(at 0.254 2.54 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "13979fdb-34e4-41fc-9b16-737ca834c23e")
@@ -8714,7 +8714,7 @@
 		)
 		(property "Value" "Tang_Nano_20k"
 			(at 10.541 48.26 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "221e7300-f001-4eb9-aaaa-777561aa9e9e")
 			(effects
 				(font
@@ -9334,7 +9334,7 @@
 		)
 		(property "Value" "74LVC245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "72f3c10f-1546-40b6-a07b-87552f56212f")
 			(effects
 				(font
@@ -9964,7 +9964,7 @@
 		)
 		(property "Value" "74HC139"
 			(at 0 3.45 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "3ed06c27-86b5-4877-99fc-26994b3e05dc")
 			(effects
 				(font
@@ -10392,7 +10392,7 @@
 		)
 		(property "Value" "74HCT11"
 			(at 0 3.45 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "e70ccca8-eed0-410e-85cc-30c744efb231")
 			(effects
 				(font
@@ -11000,7 +11000,7 @@
 		)
 		(property "Value" "74HCT245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "8be04010-6976-43a1-a36e-b7d699c74127")
 			(effects
 				(font
@@ -12852,7 +12852,7 @@
 		)
 		(property "Value" "74LVC245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "1a4da54a-ef5e-4a93-bea9-15df21b35617")
 			(effects
 				(font
@@ -13320,7 +13320,7 @@
 		)
 		(property "Value" "74LVC245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "ec11c782-97e3-4850-9c28-020bc134d489")
 			(effects
 				(font
@@ -13788,7 +13788,7 @@
 		)
 		(property "Value" "74HCT30"
 			(at 0 3.45 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "572f35c4-1209-4c31-9e22-0608ba4878de")
 			(effects
 				(font
@@ -16968,7 +16968,7 @@
 			)
 		)
 		(property "Value" "MMBT3904-TP"
-			(at 1.905 -0.508 0)
+			(at 0.254 2.54 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "6d0a3675-f5ef-45b1-b262-cec1284bc5d7")
@@ -17901,7 +17901,7 @@
 		)
 		(property "Value" "74LVC245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "736a8691-f34a-4e1c-8b45-8885bc4342a6")
 			(effects
 				(font
@@ -18368,7 +18368,7 @@
 			)
 		)
 		(property "Value" "MMBT3904-TP"
-			(at 2.413 0 0)
+			(at 0.254 2.54 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "2664561f-6a5e-4252-85fb-c203faf8e8ca")
@@ -21575,7 +21575,7 @@
 		)
 		(property "Value" "74HCT138"
 			(at 0 3.45 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "d622224a-8463-4bf0-b37e-d72373094112")
 			(effects
 				(font
@@ -22783,7 +22783,7 @@
 		)
 		(property "Value" "74LVC245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "c12fe772-3635-4ade-84d1-dbdbdebff80e")
 			(effects
 				(font
@@ -24286,7 +24286,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 4.064 0 90)
+			(at 1.524 0 90)
 			(layer "F.Fab")
 			(uuid "826c5169-576e-4b90-93db-a512ce628a26")
 			(effects
@@ -24541,7 +24541,7 @@
 		)
 		(property "Value" "74HCT245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "13ef33cd-4f17-4744-ba4d-63a55af24c51")
 			(effects
 				(font
@@ -25618,7 +25618,7 @@
 			)
 		)
 		(property "Value" "MMBT3904-TP"
-			(at 0 -6.593 0)
+			(at 0.1349 2.413 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "5404a2ed-afd6-4ef7-8f5e-49828252b3af")
@@ -26888,7 +26888,7 @@
 		)
 		(property "Value" "74LVC245"
 			(at 0 4.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "4b97fd88-868d-4585-8b82-e1f5fbf61d28")
 			(effects
 				(font
@@ -31447,7 +31447,7 @@
 			)
 		)
 		(property "Value" "AT28C64B-15PU"
-			(at 7.62 16.51 -90)
+			(at 10.0436 16.51 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "e1858adb-bbba-4af2-99d5-abbccd87eec4")
@@ -34694,7 +34694,7 @@
 			)
 		)
 		(property "Value" "RGB_CVBS"
-			(at 0 7.85 90)
+			(at 2.2759 2.2835 180)
 			(layer "F.Fab")
 			(uuid "d9e0c231-abb3-406e-87e9-185761d63326")
 			(effects
@@ -36730,7 +36730,7 @@
 			)
 		)
 		(property "Value" "MMBT3904-TP"
-			(at 0 -7.093 0)
+			(at -1.6431 2.413 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "5fc3275e-083b-44b9-a06a-94b166f8c691")
