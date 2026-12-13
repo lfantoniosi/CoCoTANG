@@ -8,6 +8,18 @@ CoCoTANG upgrades the Radio Shack/Tandy Color Computer 1 and 2 with a Tang Nano 
 
 This repository contains the FPGA sources, KiCad designs, fabrication files, and bill of materials.
 
+## Licence
+
+CoCoTANG's original code, hardware designs, and documentation are licensed under
+the GNU General Public License, version 3 or (at your option) any later version
+(`GPL-3.0-or-later`). See [LICENSE](LICENSE) for the full licence text.
+
+Third-party material retains its own licences and copyright notices. See the
+[third-party core notices](fpga/src/third_party/README.md), the
+[CoCo3FPGA video licence](fpga/src/coco3/COCO3FPGA_VIDEO_LICENSE.txt), and notices
+in individual files. The project licence does not relicense third-party material,
+including ROM images.
+
 ![Render of the complete CoCoTANG PCB panel](fpga/docs/board-panel.png)
 
 The assembly uses a **main board** for the CPU and Tang Nano 20K, **PIA0 and PIA1 adapter boards**, and an **address mux board** that replaces the motherboard 74LS138. An **analog video hat** and an **HDB-DOS ROM cartridge** are optional. The render above shows the boards arranged as a PCB panel. HDB-DOS can also be supplied through an FD-502 ROM socket or CoCo SDC flash bank.
